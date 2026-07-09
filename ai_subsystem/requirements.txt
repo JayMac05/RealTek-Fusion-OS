@@ -1,0 +1,2 @@
+# RealTek-Fusion-OS Kash AI Subsystem Dependencies
+# Add dependencies as needed during development
